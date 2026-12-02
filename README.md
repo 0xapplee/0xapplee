@@ -8,10 +8,10 @@ For audits, please contact me on Twitter ([@0xapple_](https://x.com/0xapple_)) o
 
 Project | Date | Description | Platform | Report
 -------------|------|---------------|---------------| ------ |
+[BGDLabs](https://bgdlabs.com) | Nov 2026 | Modular lending protocol with isolated markets | Sherlock | Private   |
+[Predict.fun](https://docs.predict.fun/) |Nov 2026 | Prediction market platform on BNB Chain | Bailsec | Soon   |
 [BGDLabs](https://bgdlabs.com) | Oct 2026 | Lending protocol with an ERC-4626-based liquidity token supplying assets to multiple debt engines | Sherlock | Private   |
 [ListaDAO](https://docs.bsc.lista.org/for-developer/lista-lending) | Oct 2026 | Lending protocol integrating with Uniswap V3 and Morpho, deployed on BNB Smart Chain and Ethereum  | Bailsec | [📄](https://github.com/lista-dao/moolah/blob/master/docs/audits/Bailsec-V3-Collateral-20261018.pdf)
-[Predict.fun](https://docs.predict.fun/) |Nov 2026 | Prediction market platform on BNB Chain | Bailsec | Soon   |
-[BGDLabs](https://bgdlabs.com) | Nov 2026 | Modular lending protocol with isolated markets | Sherlock | Private   |
 [Pare](https://parestocks.com/docs) | Oct 2026 |Yield-tokenization vaults integrating Uniswap V4 and oracle adapters  | Pashov Audit Group | [📄](https://github.com/pashov/audits/blob/master/team/pdf/Pare-security-review_2026-10-01.pdf)
 [Pare](https://parestocks.com/docs) | Sep 2026 |Tokenized-stock protocol on Robinhood Chain with principal/yield tokens and dividend accounting | Pashov Audit Group| [📄](https://parestocks.com/pare-security-review-pashov-2026-09.pdf)
 [Pare](https://parestocks.com/docs) | Sep 2026 |Uniswap V3-based liquidity module for principal tokens | Pashov Audit Group | [📄](https://github.com/pashov/audits/blob/master/team/pdf/Pare-security-review_2026-09-28.pdf)
