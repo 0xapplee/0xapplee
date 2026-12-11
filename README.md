@@ -8,7 +8,7 @@ For audits, please contact me on Twitter ([@0xapple_](https://x.com/0xapple_)) o
 
 Project | Date | Description | Platform | Report
 -------------|------|---------------|---------------| ------ |
-[BGDLabs](https://bgdlabs.com) | Nov 2026 | Modular lending protocol with isolated markets | Sherlock | Private   |
+[Acier](https://acier.com/) | Nov 2026 | Modular lending protocol with isolated markets | Sherlock | Private   |
 [BGDLabs](https://bgdlabs.com) | Oct 2026 | ERC-4626 lending protocol with multiple debt engines | Sherlock | Private   |
 [Tenor](https://docs.tenor.finance/get-started/overview) | May 2026 | Fixed-rate, fixed-term borrowing and lending platform built on Morpho  | Blackthorn | [📄](https://github.com/tenor-labs/tenor-contracts/blob/main/audits/2026-06-Blackthorn-review.pdf)
 [Predict.fun](https://docs.predict.fun/) |Nov 2026 | Prediction market platform on BNB Chain | Bailsec | Soon   |
