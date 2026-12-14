@@ -18,7 +18,6 @@ Project | Date | Description | Platform | Report
 [Pare](https://parestocks.com/docs) | Oct 2026 |Yield-tokenization vaults integrating Uniswap V4 and oracle adapters  | Pashov Audit Group | [📄](https://github.com/pashov/audits/blob/master/team/pdf/Pare-security-review_2026-10-01.pdf)
 [Pare](https://parestocks.com/docs) | Sep 2026 |Tokenized-stock protocol on Robinhood Chain with principal/yield tokens and dividend accounting | Pashov Audit Group| [📄](https://parestocks.com/pare-security-review-pashov-2026-09.pdf)
 [Pare](https://parestocks.com/docs) | Sep 2026 |Uniswap V3-based liquidity module for principal tokens | Pashov Audit Group | [📄](https://github.com/pashov/audits/blob/master/team/pdf/Pare-security-review_2026-09-28.pdf)
-[Buoy](https://docs.buoy.finance/) | Aug 2026 | Vault platform on **Hyperliquid** using ERC-7540-style async request/settle deposits and withdrawals   | Shieldify | [📄](https://github.com/shieldify-security/audits-portfolio/blob/main/reports/Buoy-Security-Review.pdf)
 
 ### Private Audit Engagements
 
