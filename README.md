@@ -8,9 +8,11 @@ For audits, please contact me on Twitter ([@0xapple_](https://x.com/0xapple_)) o
 
 Project | Date | Description | Platform | Report
 -------------|------|---------------|---------------| ------ |
+[Acier](https://acier.com/) | Dec 2026 | Modular lending protocol with isolated markets | Sherlock | Private   |
 [Acier](https://acier.com/) | Nov 2026 | Modular lending protocol with isolated markets | Sherlock | Private   |
 [BGDLabs](https://bgdlabs.com) | Oct 2026 | ERC-4626 lending protocol with multiple debt engines | Sherlock | Private   |
 [Tenor](https://docs.tenor.finance/get-started/overview) | May 2026 | Fixed-rate, fixed-term borrowing and lending platform built on Morpho  | Blackthorn | [📄](https://github.com/tenor-labs/tenor-contracts/blob/main/audits/2026-06-Blackthorn-review.pdf)
+[Venus](https://docs-v4.venus.io/) |Dec 2026 | Hub-vault architecture | Bailsec | Soon   |
 [Predict.fun](https://docs.predict.fun/) |Nov 2026 | Prediction market platform on BNB Chain | Bailsec | Soon   |
 [ListaDAO](https://docs.bsc.lista.org/for-developer/lista-lending) | Oct 2026 | Lending protocol integrating with Uniswap V3 and Morpho, deployed on BNB and Ethereum  | Bailsec | [📄](https://github.com/lista-dao/moolah/blob/master/docs/audits/Bailsec-V3-Collateral-20261018.pdf)
 [Pare](https://parestocks.com/docs) | Oct 2026 |Yield-tokenization vaults integrating Uniswap V4 and oracle adapters  | Pashov Audit Group | [📄](https://github.com/pashov/audits/blob/master/team/pdf/Pare-security-review_2026-10-01.pdf)
