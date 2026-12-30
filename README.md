@@ -13,7 +13,7 @@ Project | Date | Description | Platform | Report
 [BGDLabs](https://bgdlabs.com) | Oct 2026 | ERC-4626 lending protocol with multiple debt engines | Sherlock | Private   |
 [Tenor](https://docs.tenor.finance/get-started/overview) | May 2026 | Fixed-rate, fixed-term borrowing and lending platform built on Morpho  | Blackthorn | [📄](https://github.com/tenor-labs/tenor-contracts/blob/main/audits/2026-06-Blackthorn-review.pdf)
 [Venus](https://docs-v4.venus.io/) |Dec 2026 | Hub-vault architecture | Bailsec | Soon   |
-[Predict.fun](https://docs.predict.fun/) |Nov 2026 | Prediction market platform on BNB Chain | Bailsec | Soon   |
+[Predict.fun](https://docs.predict.fun/) |Nov 2026 | Prediction market platform on BNB Chain | Bailsec | [📄](https://docs.predict.fun/files/bailsec-2026-12.pdf)   |
 [ListaDAO](https://docs.bsc.lista.org/for-developer/lista-lending) | Oct 2026 | Lending protocol integrating with Uniswap V3 and Morpho, deployed on BNB and Ethereum  | Bailsec | [📄](https://github.com/lista-dao/moolah/blob/master/docs/audits/Bailsec-V3-Collateral-20261018.pdf)
 [Pare](https://parestocks.com/docs) | Oct 2026 |Yield-tokenization vaults integrating Uniswap V4 and oracle adapters  | Pashov Audit Group | [📄](https://github.com/pashov/audits/blob/master/team/pdf/Pare-security-review_2026-10-01.pdf)
 [Pare](https://parestocks.com/docs) | Sep 2026 |Tokenized-stock protocol on Robinhood Chain with principal/yield tokens and dividend accounting | Pashov Audit Group| [📄](https://parestocks.com/pare-security-review-pashov-2026-09.pdf)
